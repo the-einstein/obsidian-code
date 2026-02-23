@@ -1,0 +1,31 @@
+# Build artifacts in releases are tracked via GitHub Releases, not git
+releases/
+
+# Old build artifacts
+*.7z
+obsidian-code.exe
+obsidian-code-win64.zip
+obsidian-code-x86_64.AppImage
+
+# LÖVE2D
+*.love
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+
+# Claude
+.claude/
+
+# Test artifacts
+test-project/
+
+# Deleted frontend (was Svelte, now fully Lua)
+frontend/
+node_modules/
