@@ -8,6 +8,8 @@ Built with LuaJIT + LOVE2D. No Electron, no browser, no JavaScript runtime neede
 
 ![obsidian-code](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue)
 
+![screenshot](screenshots/screenshot.png)
+
 ## Download
 
 | Platform | Download | Size |
